@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Website - Inline CSS</title>
+</head>
+<body style="background-color:#d9f2ff; font-family:Arial; text-align:center; margin:0; padding:20px;">
+
+    <h1 style="color:blue; font-size:36px;">🌤 Weather Information</h1>
+
+    <div style="background-color:white; padding:20px; margin:20px auto; width:60%; border-radius:10px; box-shadow:2px 2px 10px gray;">
+        
+        <h2 style="color:darkgreen;">Today's Weather</h2>
+        <p style="font-size:18px; color:#333;">
+            Temperature: 31°C
+        </p>
+        <p style="font-size:18px; color:#333;">
+            Condition: Sunny
+        </p>
+        <p style="font-size:18px; color:#333;">
+            Humidity: 65%
+        </p>
+        <button style="background-color:orange; color:white; padding:10px 20px; border:none; border-radius:5px; font-size:16px;">
+            Check Forecast
+        </button>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Website - CSS Types</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #e6f7ff;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        .internal-box {
+            background-color: #ffffff;
+            padding: 15px;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 2px 2px 8px gray;
+        }
+        .external-style {
+            background-color: #d9f2ff;
+            padding: 15px;
+            margin: 20px;
+            border-radius: 8px;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color:blue;">🌤 Weather Website</h1>
+    <div class="internal-box">
+        <h2>Internal CSS Section</h2>
+        <p>Temperature: 30°C</p>
+        <button style="background-color:orange; padding:10px; border:none; border-radius:5px;">
+            Check Forecast
+        </button>
+    </div>
+    <div class="external-style">
+        <h2>External CSS Section</h2>
+        <p>Condition: Sunny</p>
+        <button class="external-btn">View Details</button>
+    </div>
+</body>
+</html>
+
