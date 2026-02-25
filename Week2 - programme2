@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Report - Animation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            width: 450px;
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+            animation: slideIn 2s ease;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+            animation: glowText 2s infinite alternate;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 15px;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        .label {
+            font-weight: bold;
+            background: #e0f7ff;
+            width: 40%;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateY(-60px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes glowText {
+            from {
+                color: darkblue;
+                text-shadow: 0 0 5px skyblue;
+            }
+            to {
+                color: red;
+                text-shadow: 0 0 12px orange;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+        <h2>🌤 Weather Report</h2>
+
+        <table>
+            <tr>
+                <td class="label">Location</td>
+                <td>Chennai</td>
+            </tr>
+            <tr>
+                <td class="label">Temperature</td>
+                <td>32°C</td>
+            </tr>
+            <tr>
+                <td class="label">Condition</td>
+                <td>Sunny</td>
+            </tr>
+            <tr>
+                <td class="label">Humidity</td>
+                <td>65%</td>
+            </tr>
+            <tr>
+                <td class="label">Wind Speed</td>
+                <td>12 km/h</td>
+            </tr>
+            <tr>
+                <td class="label">Date</td>
+                <td>25 Feb 2026</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
